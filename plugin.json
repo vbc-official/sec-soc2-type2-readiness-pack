@@ -1,0 +1,17 @@
+{
+  "name": "sec-soc2-type2-readiness-pack",
+  "displayName": "Technical Controls and Evidence Automation for SOC 2 Type II (Kiểm soát kỹ thuật và tự động hóa bằng chứng cho SOC 2 Type II)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-soc2-type2-readiness-pack",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Technical Controls and Evidence Automation for SOC 2 Type II | Kiểm soát kỹ thuật và tự động hóa bằng chứng cho SOC 2 Type II - Thiết lập và tự động hóa các kiểm soát kỹ thuật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-soc2-type2-readiness-pack (Kiểm soát kỹ thuật và tự động hóa bằng chứng cho SOC 2 Type II) to my current task",
+    "Validate inputs and checklist for sec-soc2-type2-readiness-pack"
+  ]
+}
